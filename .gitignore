@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.idea/
+*.iml
+.cache/
+*.bin
+*.pt
+*.pth
+*.safetensors
+*.h5
